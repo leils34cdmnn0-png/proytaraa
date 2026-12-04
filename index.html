@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cafetería Escolar</title>
+     <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+
+    <!-- Compiled and minified JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+            
+  <style>
+    
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(to bottom, #e598c8, #ffffff);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      color: #111;
+    }
+
+    /* Estilo del buzón de mejoras */
+    .buzon {
+      margin-top: 30px;
+      padding-top: 10px;
+    }
+
+    /* Estilos para el formulario de comentarios y sugerencias */
+    form {
+      background: rgba(255, 255, 255, 0.7);
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 500px;
+      margin-top: 15px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    input[type="text"] {
+      width: 100%;
+      max-width: 480px;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      width: 100%;
+      max-width: 480px;
+      height: 100px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+      display: block;
+      margin-top: 5px;
+      margin-bottom: 10px;
+      box-sizing: border-box;
+    }
+
+    button {
+      background-color: #8e44ad;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 15px;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #732d91;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. TODO EL CÓDIGO DE JAVASCRIPT AL PRINCIPIO -->
+  <script>
+    // Alertas iniciales
+    alert("¡Bienvenido a la Cafetería Escolar aquí podrás ver nuestra información y poner tus comentarios!");
+    alert("¡Excelente! A continuación conocerás cómo ahora ofrecemos precios accesibles, atención amable y respetuosa para la comunidad escolar y a los demás.");
+
+    // Preguntas de alumno/docente y dinero al inicio
+    let rol = prompt("¡Bienvenido a la nueva cafetería escolar! ¿Eres alumno o docente?");
+
+    if (rol !== null && rol.trim() !== "") {
+      let dinero = prompt("Hola " + rol + ", sabemos que antes los precios eran muy elevados. ¿Cuánto dinero traías hoy para tu lunch?");
+
+      if (dinero !== null && dinero.trim() !== "") {
+        alert("¡Con $" + dinero + " pesos te alcanza muy bien! Ahora tenemos precios justos y atención rápida para que comas bien, te sientas cómodo y te rinda el dinero en tu receso.");
+      }
+    }
+  </script>
+
+  <!-- 2. CONTENIDO PRINCIPAL DE TU PÁGINA -->
+  <h1>¿Quiénes somos y qué haremos para mejorar la cafetería?</h1>
+  <p>
+    Somos una nueva cafetería escolar que busca ofrecer alimentos y bebidas a precios accesibles para todos los alumnos, maestros y trabajadores de la escuela.
+  </p>
+
+  <h2>Identificación del problema</h2>
+  <p>
+    En nuestra institución educativa se ha identificado una problemática constante que afecta de manera directa a los estudiantes y docentes durante el horario de receso. Por un lado, los precios excesivamente elevados en el costo de los productos y alimentos impiden que muchos alumnos puedan comprar diariamente un desayuno o comida completa, afectando su rendimiento y bienestar. Por otro lado, el tiempo de espera prolongado en las filas provoca que los estudiantes pierdan gran parte o la totalidad de su descanso, generando frustración y estrés. A raíz de estas deficiencias, los estudiantes se ven obligados a gastar la mayor parte de su dinero en un solo producto costoso, o bien, quedarse todo el receso formados sin alcanzar a comprar nada.
+  </p>
+
+  <h2>Nuestra solución</h2>
+  <p>
+    Implementación de precios justos y accesibles: Ofrecer un menú variado, nutritivo y económico que se adapte al bolsillo real de los alumnos, asegurando que ningún escolar se quede sin comer por falta de recursos, protegiendo la economía de las familias. Atención ágil, eficiente y cálida: Donde el personal atienda con cortesía y buena disposición. Justificación: Al agilizar los tiempos de espera y ofrecer precios justos, transformamos el receso en un espacio eficiente donde los estudiantes realmente pueden descansar, ser valorados y aprovechar su tiempo libre.
+  </p>
+  <br>
+       <h2>Menú de nuestra cafetería</h2>
+
+
+    <table class="striped">
+
+    <thead>
+       
+
+    <tbody>
+
+        <tr>
+            <th>Producto</th>
+            <th>Opciones </th>
+            <th>Precio</th>
+        </tr>
+   
+
+        <tr>
+            <td>Tortas</td>
+            <td>Jamón,Pierna,Salchicha,Queso,Torta chilaquiles y Sandwich </td>
+            <td>$25</td>
+        </tr>
+
+        
+            <td>Guisados</td>
+            <td>Enchiladas,Chilaquiles,Tostadas de tinga,Sopes,Quesadillas</td>
+            <td>$25</td>
+        </tr>
+
+
+        <tr>
+            <td>Fruta</td>
+            <td>Fruta de temporada</td>
+            <td>$15</td>
+        </tr>
+
+        <tr>
+            <td>Postres </td>
+            <td>Galletas de vainilla de Chocolate,Panques,Pay de limon,Flanes y Gelatinas   </td>
+            <td>$15</td>
+        </tr>
+
+        <tr>
+            <td>Bevidas </td>
+            <td>Agua natural y de sabor,Jugos ,Cafe,te y Atole </td>
+            <td>$15</td>
+        </tr>
+
+
+        <tr>
+            <td>Yogur</td>
+            <td>Yogur con fruta</td>
+            <td>$14</td>
+        </tr>
+
+
+        <tr>
+            <td>Snacks</td>
+            <td>Palomitas,Papas,Dulces,Cacahuates </td>
+            <td>$10</td>
+        </tr>
+
+    </tbody>
+
+    </table>
+
+
+    
+
+       
+            
+
+  <!-- 3. BUZÓN DE MEJORAS -->
+  <div class="buzon">
+    <h2>Buzón de mejoras</h2>
+    <textarea placeholder="Escribe aquí tu comentario o sugerencia..."></textarea>
+    <button type="button" onclick="alert('¡Gracias! Tu sugerencia ha sido enviada.')">Enviar sugerencia</button>
+  </div>
+
+  <hr style="margin: 35px 0; border: 0; border-top: 1px solid rgba(0,0,0,0.15);">
+
+  <!-- 4. SECCIÓN DE COMENTARIOS Y SUGERENCIAS (CON FORMULARIO COMPLETO) -->
+  <h2>Comentarios y sugerencias</h2>
+
+  <p>
+    Tu opinión es importante para nosotros.<br>
+    Ayúdanos a mejorar nuestra cafetería.
+  </p>
+
+  <form onsubmit="alert('¡Gracias por enviar tu comentario!');">
+    <label>Nombre:</label>
+    <br>
+    <input type="text" placeholder="Escribe tu nombre">
+
+    <br><br>
+
+    <label>¿Qué podemos mejorar?</label>
+    <br>
+    <textarea placeholder="Escribe tu comentario o sugerencia..."></textarea>
+
+    <br>
+
+    <button type="submit">Enviar comentario</button>
+  </form>
+
+</body>
+</html>
